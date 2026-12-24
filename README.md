@@ -14,10 +14,10 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🏢 Estagiário na **Intersolid** (software house de sistemas **ERP**), na área de **Certificação e Homologação**: testo e valido funcionalidades nas versões **Web e Desktop (legado em Delphi)**, comparo comportamentos, consulto dados em **Oracle e Firebird** com SQL e registro divergências para o time de desenvolvimento.
-- 🎓 Técnico em Análise e Desenvolvimento de Sistemas (**SENAI**) e graduando em **ADS**.
-- 🧩 Desenvolvo sistemas para clientes reais (agendamento, hamburguerias, sites comerciais) e projetos de estudo para praticar arquitetura e regras de negócio.
-- 🎯 Quero construir soluções completas, entender a fundo as regras de negócio e entregar sistemas organizados e fáceis de manter.
+- 🏢 Estagiário de desenvolvimento na **Intersolid** (software house de sistemas **ERP**)
+- 🎓Técnico em Análise e Desenvolvimento de Sistemas (**SENAI**) e graduando em **ADS**.
+-  Desenvolvo sistemas para clientes reais (agendamento, hamburguerias, sites comerciais) e projetos de estudo para praticar arquitetura e regras de negócio.
+-  Quero construir soluções completas, entender a fundo as regras de negócio e entregar sistemas organizados e fáceis de manter.
 
 ## 🔭 Foco atual
 

@@ -14,18 +14,18 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🏢 Estagiário de desenvolvimento na **Intersolid** (software house de sistemas **ERP**)
-- 🎓Técnico em Análise e Desenvolvimento de Sistemas (**SENAI**) e graduando em **ADS**.
--  Desenvolvo sistemas para clientes reais (agendamento, hamburguerias, sites comerciais) e projetos de estudo para praticar arquitetura e regras de negócio.
--  Quero construir soluções completas, entender a fundo as regras de negócio e entregar sistemas organizados e fáceis de manter.
+- Estagiário de desenvolvimento na **Intersolid** (software house de sistemas **ERP**)
+- Técnico em Análise e Desenvolvimento de Sistemas (**SENAI**) e graduando em **ADS**.
+- Desenvolvo sistemas para clientes reais (agendamento, hamburguerias, sites comerciais) e projetos de estudo para praticar arquitetura e regras de negócio.
+- Quero construir soluções completas, entender a fundo as regras de negócio e entregar sistemas organizados e fáceis de manter.
 
 ## 🔭 Foco atual
 
-- 🐍 Backend com **Python** (Flask, SQLAlchemy 2) e APIs REST seguras (JWT, perfis de acesso)
-- 🗄️ Bancos de dados: modelagem, SQL e transações
-- 🧪 Testes automatizados (**pytest**) e qualidade de código
-- 💼 Domínio de **ERP**: financeiro, conciliação bancária e integrações
-- 🐳 Docker e deploy
+- Backend com **Python** (Flask, SQLAlchemy 2) e APIs REST seguras (JWT, perfis de acesso)
+- Bancos de dados: modelagem, SQL e transações
+- Testes automatizados (**pytest**) e qualidade de código
+- Domínio de **ERP**: financeiro, conciliação bancária e integrações
+- Docker e deploy
 
 ## 🛠️ Tecnologias
 
@@ -74,7 +74,7 @@
 | [**agenda_web**](https://github.com/vinicincosta/agenda_web) | Front-end web que consome a API de agendamento: agenda por dia com filtros, grade de horários livres, cadastros de clientes, médicos, bloqueios e usuários. | Flask, Jinja, Bootstrap 5, JavaScript |
 | [**MonolitoFinanceiro**](https://github.com/vinicincosta/MonolitoFinanceiro) | Sistema desktop de fluxo de caixa (entradas, saídas e resumo), login com BCrypt e relatórios. Projeto de estudo e portfólio. | Delphi VCL, FireDAC, MySQL |
 | [**Tercos-Marina**](https://github.com/vinicincosta/Tercos-Marina) | Site/landing page responsivo para uma cliente, com pedido enviado automaticamente por WhatsApp (resumo, produto e imagens). | HTML, CSS, JavaScript |
-| [**Stock**](https://github.com/vinicincosta/Stock) | Controle de produtos e movimentações de estoque. | Delphi |
+| [**API HAMBURGUERIA **](https://github.com/vinicincosta/HamburgueriaAPI-refatorada-master) | Controle e Gerenciamento completo de uma Hamburgueria | Integração web para gerenciamento - controle - dashboards... e aplicativos para delivery - uso do garçom - históricos...
 
 ### 📚 Projetos de estudo (SENAI)
 

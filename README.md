@@ -74,7 +74,7 @@
 | [**agenda_web**](https://github.com/vinicincosta/agenda_web) | Front-end web que consome a API de agendamento: agenda por dia com filtros, grade de horários livres, cadastros de clientes, médicos, bloqueios e usuários. | Flask, Jinja, Bootstrap 5, JavaScript |
 | [**MonolitoFinanceiro**](https://github.com/vinicincosta/MonolitoFinanceiro) | Sistema desktop de fluxo de caixa (entradas, saídas e resumo), login com BCrypt e relatórios. Projeto de estudo e portfólio. | Delphi VCL, FireDAC, MySQL |
 | [**Tercos-Marina**](https://github.com/vinicincosta/Tercos-Marina) | Site/landing page responsivo para uma cliente, com pedido enviado automaticamente por WhatsApp (resumo, produto e imagens). | HTML, CSS, JavaScript |
-| [**API HAMBURGUERIA **](https://github.com/vinicincosta/HamburgueriaAPI-refatorada-master) | Controle e Gerenciamento completo de uma Hamburgueria | Integração web para gerenciamento - controle - dashboards... e aplicativos para delivery - uso do garçom - históricos...
+| [**API HAMBURGUERIA **](https://github.com/vinicincosta/HamburgueriaAPI-master) | Controle e Gerenciamento completo de uma Hamburgueria | Integração web para gerenciamento - controle - dashboards... e aplicativos para delivery - uso do garçom - históricos...
 
 ### 📚 Projetos de estudo (SENAI)
 
